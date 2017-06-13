@@ -38,12 +38,12 @@ $(dev) git checkout -b myIssue dev
 
 4. Haz los cambios que desees en los ficheros fuente y comitéalos:
 ```
-$ git commit -am "Your message"
+$(myIssue) git commit -am "Your message"
 ```
 
 5. Haz *push* a tu repo remoto en Github (el que has forkeado)
 ```
-$ git push origin myIssue
+$(myIssue) git push origin myIssue
 ```
 
 6. *Desde el repo de la AED* crea un pull request:
@@ -56,8 +56,8 @@ $ git push origin myIssue
 
 7. *Tras la aceptación de tu pull request*, borra la rama *myIssue* en tu repo local y remoto:
 ```
-git branch -d myIssue
-git push origin --delete myIssue
+$(dev) git branch -d myIssue
+$(dev) git push origin --delete myIssue
 ```
 
 **¡Y ya está! Ahora a por el próximo issue... :)**
