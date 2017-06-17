@@ -31,7 +31,7 @@ $(dev) git pull upstream dev
 $(dev) git push origin dev
 ```
 
-3. Crea un sub-rama para la issue en tu rama *dev* local. Para nombrar la rama utiliza el formato <num.issue>-<descripción>:
+3. Crea un sub-rama para la issue en tu rama *dev* local. Para nombrar la rama utiliza el formato '_<num.issue>-<descripción>_':
 ```
 $(dev) git checkout -b nn-myIssue dev
 ```
