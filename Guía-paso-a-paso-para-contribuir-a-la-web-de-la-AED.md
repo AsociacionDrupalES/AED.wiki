@@ -24,33 +24,33 @@ De manera que la estructura de repos quedaría así:
 1. Busca algún issue abierto al que quieras contribuir con un parche, o bien crea uno nuevo con algún error en la web que hayas detectado. Antes de abrir un nuevo issue, asegúrate que no hay ninguno abierto igual o relacionado.
 
 
-2. Antes de hacer ningún cambio, sincroniza tus repos local y remoto para incorporar
+2. Antes de hacer algún cambio, sincroniza tus repos local y remoto para incorporar
 hasta el último commit en la rama dev del repo de la AED (mainstream):
 ```
 $(dev) git pull upstream dev
 $(dev) git push origin dev
 ```
 
-3. Crea un sub-rama para la issue en tu rama *dev* local:
+3. Crea un sub-rama para la issue en tu rama *dev* local. Para nombrar la rama utiliza el formato <num.issue>-<descripción>:
 ```
-$(dev) git checkout -b myIssue dev
+$(dev) git checkout -b nn-myIssue dev
 ```
 
 4. Haz los cambios que desees en los ficheros fuente y comitéalos:
 ```
-$(myIssue) git commit -am "Your message"
+$(nn-myIssue) git commit -am "Your message"
 ```
 
 5. Haz *push* a tu repo remoto en Github (el que has forkeado)
 ```
-$(myIssue) git push origin myIssue
+$(nn-myIssue) git push origin nn-myIssue
 ```
 
 6. *Desde el repo de la AED* crea un pull request:
 
 ![aed-contribuir-2a](https://user-images.githubusercontent.com/12266539/27069863-ed0256d8-5016-11e7-85c9-78acf486b74a.jpg)
 
-> **MUY IMPORTANTE: No olvides seleccionar como rama con la que comparar la 'dev' del repo de la AED**. También no olvides asignarte el pull request y sobre todo, *asignar a un reviewer* (al menos a nuestro amigo @capynet)
+> **MUY IMPORTANTE: No olvides seleccionar como rama con la que comparar la 'dev' del repo de la AED**. Tampoco olvides asignarte el pull request y sobre todo, *asignar a un reviewer* (al menos a nuestro amigo @capynet)
 
 ![aed-contribuir-2b](https://user-images.githubusercontent.com/12266539/27069862-ecfbcb2e-5016-11e7-866c-cba5badd64c5.jpg)
 
