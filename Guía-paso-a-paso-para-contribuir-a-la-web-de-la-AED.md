@@ -56,10 +56,10 @@ $(nn-myIssue) git push origin nn-myIssue
 
 7. *Tras la aceptación de tu pull request*, borra la rama *myIssue* en tu repo local y remoto:
 ```
-$(dev) git branch -d myIssue
-$(dev) git push origin --delete myIssue
+$(dev) git branch -d nn-myIssue
+$(dev) git push origin --delete nn-myIssue
 ```
 
 **¡Y ya está! Ahora a por el próximo issue... :)**
 
-(_Y perdonad por el spanglish y las patadas al diccionario..._)
+(_Y perdonad por el spanglish y las patadas al diccionario, pero nosotros nos entendemos..._)
