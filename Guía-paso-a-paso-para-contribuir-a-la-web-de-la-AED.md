@@ -43,7 +43,7 @@ $(nn-myIssue) git commit -am "Your message"
 
 5. Haz *push* a tu repo remoto en Github (el que has forkeado)
 ```
-$(nn-myIssue) git push origin nn-myIssue
+$(nn-myIssue) git push --set-upstream origin nn-myIssue
 ```
 
 6. *Desde el repo de la AED* crea un pull request:
