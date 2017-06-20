@@ -30,6 +30,10 @@ hasta el último commit en la rama dev del repo de la AED (mainstream):
 $(dev) git pull upstream dev
 $(dev) git push origin dev
 ```
+3. Importa la configuración que viene del repo a tu BBDD local, ya que puede haber cambiado:
+```
+$(dev) drush cim
+```
 
 3. Crea un sub-rama para la issue en tu rama *dev* local. Para nombrar la rama utiliza el formato '_<num.issue>-<descripción>_':
 ```
@@ -50,7 +54,7 @@ $(nn-myIssue) git push --set-upstream origin nn-myIssue
 
 ![aed-contribuir-2a](https://user-images.githubusercontent.com/12266539/27069863-ed0256d8-5016-11e7-85c9-78acf486b74a.jpg)
 
-> **MUY IMPORTANTE: No olvides seleccionar como rama con la que comparar la 'dev' del repo de la AED**. Tampoco olvides asignarte el pull request y sobre todo, *asignar a un reviewer* (al menos a nuestro amigo @capynet)
+> **MUY IMPORTANTE: No olvides seleccionar como rama con la que comparar la 'dev' del repo de la AED** (púlsa el enlace _compare across forks_ para mostrar las ramas). Tampoco olvides asignarte el pull request y sobre todo, *asignar a un reviewer* (al menos a nuestro amigo @capynet)
 
 ![aed-contribuir-2b](https://user-images.githubusercontent.com/12266539/27069862-ecfbcb2e-5016-11e7-866c-cba5badd64c5.jpg)
 
