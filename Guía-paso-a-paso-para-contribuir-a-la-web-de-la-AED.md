@@ -40,8 +40,9 @@ $(dev) drush cim
 $(dev) git checkout -b nn-myIssue dev
 ```
 
-4. Haz los cambios que desees en los ficheros fuente y comitéalos:
+4. Haz los cambios que desees en los ficheros fuente y/o mediante la UI (exporta la configuración en este caso). Finalmente haz commit:
 ```
+$(nn-myIssue) drush cex
 $(nn-myIssue) git commit -am "Your message"
 ```
 
